@@ -1,0 +1,14 @@
+# Testing Checklist
+- [ ] Run `python main.py`.
+- [ ] View sample records.
+- [ ] Search by ID and name.
+- [ ] Filter by department and semester.
+- [ ] Add a valid fictional student.
+- [ ] Try blank name, non-numeric mark and mark 120; confirm rejection.
+- [ ] Check total, average, grade and pass result.
+- [ ] Close and reopen; confirm records persist.
+- [ ] Import a valid CSV.
+- [ ] Import a CSV with an invalid row; check row-level error.
+- [ ] Export CSV, Markdown and text reports.
+- [ ] Install Matplotlib and generate chart.
+- [ ] Run `python -m unittest discover -s tests -v`.

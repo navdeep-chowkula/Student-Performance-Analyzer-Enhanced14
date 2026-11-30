@@ -1,0 +1,11 @@
+CAMPUSSOLVE - START HERE
+1. Extract this ZIP.
+2. Open the extracted folder.
+3. In File Explorer address bar type cmd and press Enter.
+4. Run: python --version
+5. Run: python main.py (or py main.py)
+6. Choose menu options; choose 0 to save and exit.
+Optional chart: python -m pip install matplotlib
+Tests: python -m unittest discover -s tests -v
+If Python is not recognized, install Python 3.10+ and select Add Python to PATH.
+Read README.md and TEAM_AND_DEMO_GUIDE.md.

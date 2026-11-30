@@ -1,0 +1,602 @@
+[
+  {
+    "student_id": "CS001",
+    "name": "Aarav Sharma",
+    "department": "CSE",
+    "semester": 1,
+    "marks": {
+      "Python": 84,
+      "Mathematics": 91,
+      "English": 83,
+      "Computer Science": 90,
+      "Digital Systems": 82
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS002",
+    "name": "Diya Reddy",
+    "department": "CSE",
+    "semester": 2,
+    "marks": {
+      "Python": 75,
+      "Mathematics": 82,
+      "English": 74,
+      "Computer Science": 81,
+      "Digital Systems": 73
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS003",
+    "name": "Ishaan Patel",
+    "department": "ECE",
+    "semester": 3,
+    "marks": {
+      "Python": 71,
+      "Mathematics": 63,
+      "English": 70,
+      "Computer Science": 62,
+      "Digital Systems": 69
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS004",
+    "name": "Ananya Rao",
+    "department": "CSE",
+    "semester": 4,
+    "marks": {
+      "Python": 98,
+      "Mathematics": 90,
+      "English": 97,
+      "Computer Science": 89,
+      "Digital Systems": 96
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS005",
+    "name": "Vihaan Kumar",
+    "department": "IT",
+    "semester": 1,
+    "marks": {
+      "Python": 47,
+      "Mathematics": 54,
+      "English": 61,
+      "Computer Science": 53,
+      "Digital Systems": 60
+    },
+    "assignment_due": "2026-11-18",
+    "assignment_submitted": false
+  },
+  {
+    "student_id": "CS006",
+    "name": "Saanvi Gupta",
+    "department": "ECE",
+    "semester": 2,
+    "marks": {
+      "Python": 78,
+      "Mathematics": 85,
+      "English": 77,
+      "Computer Science": 84,
+      "Digital Systems": 76
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS007",
+    "name": "Arjun Nair",
+    "department": "CSE",
+    "semester": 3,
+    "marks": {
+      "Python": 60,
+      "Mathematics": 67,
+      "English": 59,
+      "Computer Science": 66,
+      "Digital Systems": 58
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS008",
+    "name": "Meera Iyer",
+    "department": "IT",
+    "semester": 4,
+    "marks": {
+      "Python": 47,
+      "Mathematics": 39,
+      "English": 46,
+      "Computer Science": 38,
+      "Digital Systems": 45
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS009",
+    "name": "Reyansh Singh",
+    "department": "CSE",
+    "semester": 1,
+    "marks": {
+      "Python": 100,
+      "Mathematics": 94,
+      "English": 100,
+      "Computer Science": 93,
+      "Digital Systems": 100
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS010",
+    "name": "Aadhya Das",
+    "department": "ECE",
+    "semester": 2,
+    "marks": {
+      "Python": 66,
+      "Mathematics": 73,
+      "English": 80,
+      "Computer Science": 72,
+      "Digital Systems": 79
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS011",
+    "name": "Kabir Joshi",
+    "department": "IT",
+    "semester": 3,
+    "marks": {
+      "Python": 54,
+      "Mathematics": 61,
+      "English": 53,
+      "Computer Science": 60,
+      "Digital Systems": 52
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS012",
+    "name": "Myra Khan",
+    "department": "CSE",
+    "semester": 4,
+    "marks": {
+      "Python": 85,
+      "Mathematics": 92,
+      "English": 84,
+      "Computer Science": 91,
+      "Digital Systems": 83
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS013",
+    "name": "Advik Verma",
+    "department": "ECE",
+    "semester": 1,
+    "marks": {
+      "Python": 41,
+      "Mathematics": 33,
+      "English": 40,
+      "Computer Science": 32,
+      "Digital Systems": 39
+    },
+    "assignment_due": "2026-11-18",
+    "assignment_submitted": false
+  },
+  {
+    "student_id": "CS014",
+    "name": "Ira Menon",
+    "department": "CSE",
+    "semester": 2,
+    "marks": {
+      "Python": 96,
+      "Mathematics": 88,
+      "English": 95,
+      "Computer Science": 87,
+      "Digital Systems": 94
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS015",
+    "name": "Vivaan Shah",
+    "department": "IT",
+    "semester": 3,
+    "marks": {
+      "Python": 60,
+      "Mathematics": 67,
+      "English": 74,
+      "Computer Science": 66,
+      "Digital Systems": 73
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS016",
+    "name": "Anika Bose",
+    "department": "ECE",
+    "semester": 4,
+    "marks": {
+      "Python": 74,
+      "Mathematics": 81,
+      "English": 73,
+      "Computer Science": 80,
+      "Digital Systems": 72
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS017",
+    "name": "Krish Malhotra",
+    "department": "CSE",
+    "semester": 1,
+    "marks": {
+      "Python": 83,
+      "Mathematics": 90,
+      "English": 82,
+      "Computer Science": 89,
+      "Digital Systems": 81
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS018",
+    "name": "Sara Thomas",
+    "department": "IT",
+    "semester": 2,
+    "marks": {
+      "Python": 51,
+      "Mathematics": 43,
+      "English": 50,
+      "Computer Science": 42,
+      "Digital Systems": 49
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS019",
+    "name": "Rohan Das",
+    "department": "ECE",
+    "semester": 3,
+    "marks": {
+      "Python": 77,
+      "Mathematics": 69,
+      "English": 76,
+      "Computer Science": 68,
+      "Digital Systems": 75
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS020",
+    "name": "Tara Kapoor",
+    "department": "CSE",
+    "semester": 4,
+    "marks": {
+      "Python": 88,
+      "Mathematics": 95,
+      "English": 100,
+      "Computer Science": 94,
+      "Digital Systems": 100
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS021",
+    "name": "Neil Joseph",
+    "department": "IT",
+    "semester": 1,
+    "marks": {
+      "Python": 59,
+      "Mathematics": 66,
+      "English": 58,
+      "Computer Science": 65,
+      "Digital Systems": 57
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS022",
+    "name": "Kiara Roy",
+    "department": "ECE",
+    "semester": 2,
+    "marks": {
+      "Python": 79,
+      "Mathematics": 86,
+      "English": 78,
+      "Computer Science": 85,
+      "Digital Systems": 77
+    },
+    "assignment_due": "2026-11-18",
+    "assignment_submitted": false
+  },
+  {
+    "student_id": "CS023",
+    "name": "Dhruv Jain",
+    "department": "CSE",
+    "semester": 3,
+    "marks": {
+      "Python": 58,
+      "Mathematics": 50,
+      "English": 57,
+      "Computer Science": 49,
+      "Digital Systems": 56
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS024",
+    "name": "Pihu Sinha",
+    "department": "IT",
+    "semester": 4,
+    "marks": {
+      "Python": 94,
+      "Mathematics": 86,
+      "English": 93,
+      "Computer Science": 85,
+      "Digital Systems": 92
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS025",
+    "name": "Ayaan Ali",
+    "department": "ECE",
+    "semester": 1,
+    "marks": {
+      "Python": 35,
+      "Mathematics": 42,
+      "English": 49,
+      "Computer Science": 41,
+      "Digital Systems": 48
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS026",
+    "name": "Navya Pillai",
+    "department": "CSE",
+    "semester": 2,
+    "marks": {
+      "Python": 71,
+      "Mathematics": 78,
+      "English": 70,
+      "Computer Science": 77,
+      "Digital Systems": 69
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS027",
+    "name": "Atharv Kulkarni",
+    "department": "IT",
+    "semester": 3,
+    "marks": {
+      "Python": 67,
+      "Mathematics": 74,
+      "English": 66,
+      "Computer Science": 73,
+      "Digital Systems": 65
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS028",
+    "name": "Riya Chawla",
+    "department": "ECE",
+    "semester": 4,
+    "marks": {
+      "Python": 94,
+      "Mathematics": 86,
+      "English": 93,
+      "Computer Science": 85,
+      "Digital Systems": 92
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS029",
+    "name": "Samarth Rao",
+    "department": "CSE",
+    "semester": 1,
+    "marks": {
+      "Python": 64,
+      "Mathematics": 56,
+      "English": 63,
+      "Computer Science": 55,
+      "Digital Systems": 62
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS030",
+    "name": "Aisha Paul",
+    "department": "IT",
+    "semester": 2,
+    "marks": {
+      "Python": 76,
+      "Mathematics": 83,
+      "English": 90,
+      "Computer Science": 82,
+      "Digital Systems": 89
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS031",
+    "name": "Yash Bhat",
+    "department": "ECE",
+    "semester": 3,
+    "marks": {
+      "Python": 67,
+      "Mathematics": 74,
+      "English": 66,
+      "Computer Science": 73,
+      "Digital Systems": 65
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS032",
+    "name": "Mira Sen",
+    "department": "CSE",
+    "semester": 4,
+    "marks": {
+      "Python": 46,
+      "Mathematics": 53,
+      "English": 45,
+      "Computer Science": 52,
+      "Digital Systems": 44
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS033",
+    "name": "Om Prakash",
+    "department": "IT",
+    "semester": 1,
+    "marks": {
+      "Python": 98,
+      "Mathematics": 90,
+      "English": 97,
+      "Computer Science": 89,
+      "Digital Systems": 96
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS034",
+    "name": "Zoya Mirza",
+    "department": "ECE",
+    "semester": 2,
+    "marks": {
+      "Python": 70,
+      "Mathematics": 62,
+      "English": 69,
+      "Computer Science": 61,
+      "Digital Systems": 68
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS035",
+    "name": "Parth Mehta",
+    "department": "CSE",
+    "semester": 3,
+    "marks": {
+      "Python": 72,
+      "Mathematics": 79,
+      "English": 86,
+      "Computer Science": 78,
+      "Digital Systems": 85
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS036",
+    "name": "Nisha George",
+    "department": "IT",
+    "semester": 4,
+    "marks": {
+      "Python": 48,
+      "Mathematics": 55,
+      "English": 47,
+      "Computer Science": 54,
+      "Digital Systems": 46
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS037",
+    "name": "Kian Dutta",
+    "department": "ECE",
+    "semester": 1,
+    "marks": {
+      "Python": 86,
+      "Mathematics": 93,
+      "English": 85,
+      "Computer Science": 92,
+      "Digital Systems": 84
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS038",
+    "name": "Avni Shetty",
+    "department": "CSE",
+    "semester": 2,
+    "marks": {
+      "Python": 76,
+      "Mathematics": 68,
+      "English": 75,
+      "Computer Science": 67,
+      "Digital Systems": 74
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS039",
+    "name": "Dev Anand",
+    "department": "IT",
+    "semester": 3,
+    "marks": {
+      "Python": 65,
+      "Mathematics": 57,
+      "English": 64,
+      "Computer Science": 56,
+      "Digital Systems": 63
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  },
+  {
+    "student_id": "CS040",
+    "name": "Lavanya Krishnan",
+    "department": "ECE",
+    "semester": 4,
+    "marks": {
+      "Python": 83,
+      "Mathematics": 90,
+      "English": 97,
+      "Computer Science": 89,
+      "Digital Systems": 96
+    },
+    "assignment_due": "",
+    "assignment_submitted": true
+  }
+]
